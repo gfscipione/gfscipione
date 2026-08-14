@@ -32,6 +32,8 @@ I benchmarked the market, identified virtual interior design as a scalable servi
 
 I designed a private analytics system that combines first-party events, lead evidence, search performance, and page-performance data. Its architecture emphasizes trustworthy inputs through deduplication, PII scrubbing, human/bot classification, rate limiting, backfills, and auditable synchronization runs.
 
+[Read the sanitized case study →](https://github.com/gfscipione/business-systems-case-studies/tree/main/insights-measurement-system)
+
 ## How I work
 
 **Observe → clarify → extract rules → define the human/automation boundary → build → test → deploy → monitor → iterate**
@@ -47,4 +49,3 @@ Python, FastAPI, Flask, JavaScript, TypeScript, Next.js, React, SQL, SQLite, Pos
 - [LinkedIn](https://www.linkedin.com/in/gabrielscipione)
 - [Elevator Lab](https://donebyelevator.com)
 - [gabriel@donebyelevator.com](mailto:gabriel@donebyelevator.com)
-
