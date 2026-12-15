@@ -1,51 +1,31 @@
-# Gabriel Scipione
+![Gabriel Scipione, AI Product Builder and Business Systems at Elevator Lab](assets/gabriel.png)
 
-**Business Systems & Solutions Builder**
+I build software for people who run day to day operations. I started out coordinating rides and running a salon business. Those jobs still shape how I design a product. I want to know what someone has to decide, how much time they have and what happens if we get it wrong.
 
-I turn ambiguous business operations into reliable digital systems.
-
-My work usually starts before the solution is obvious. I learn how the operation actually works, identify the decisions and constraints hidden inside the workflow, decide what should be automated and what should remain under human control, and carry the resulting system through implementation and production.
-
-## What I build
-
-- Business systems and internal tools
-- Technical implementations and third-party integrations
-- Workflow automation with explicit human controls
-- Customer portals, lead-intake systems, and operational interfaces
-- Analytics and decision-support products
+I use Codex to build and test portals, integrations and internal tools. I work with the people who use them, from the first sketch through launch.
 
 ## Selected work
 
-### Transportation operations system
+### [Behind the Booking](https://github.com/gfscipione/business-systems-case-studies/tree/main/transportation-operations-system)
 
-I translated a manual transportation workflow into a production system that evaluates routing, traffic, flight, scheduling, conflict, and operational-economics signals. Routine monitoring and rule evaluation are automated; ambiguous and higher-risk cases remain under human control. The private system includes a Python operations service, a separate Next.js and Supabase driver portal, production monitoring and recovery controls, and **263 passing backend tests across 36 test files**.
+Can a driver take one more trip and still make the next pickup? I built a dispatch system to answer that question and a portal where drivers check their schedules and flights.
 
-[Read the sanitized case study →](https://github.com/gfscipione/business-systems-case-studies/tree/main/transportation-operations-system)
+**90 to 15 seconds** per ride evaluation. **60% less** manual communication between drivers and dispatch. **200+ drivers** use the portal.
 
-### SIAMO digital customer and lead system
+[See how a $95 offer changes with ten minutes of driving time →](https://github.com/gfscipione/business-systems-case-studies/tree/main/transportation-operations-system#one-offer-two-outcomes)
 
-I benchmarked the market, identified virtual interior design as a scalable service direction, and translated that strategy into a redesigned Next.js customer experience. The implementation connects bilingual acquisition pages, structured intake, file collection, transactional communication, analytics, and an SEO-conscious migration from WordPress.
+### [Insights](https://github.com/gfscipione/business-systems-case-studies/tree/main/insights-measurement-system)
 
-[View the public repository →](https://github.com/gfscipione/siamo-headless)
+A click on a contact button and a form submission can describe the same inquiry. I built a dashboard that separates estimated conversions from verified leads and shows when each data source last updated.
 
-### Insights dashboard
+### [SIAMO](https://github.com/gfscipione/business-systems-case-studies/tree/main/siamo-digital-customer-system)
 
-I designed a private analytics system that combines first-party events, lead evidence, search performance, and page-performance data. Its architecture emphasizes trustworthy inputs through deduplication, PII scrubbing, human/bot classification, rate limiting, backfills, and auditable synchronization runs.
+I worked with an interior design studio to launch a bilingual online experience. A prospective client can choose a service, share plans and describe a room. The studio gets a project brief with secure access to the files.
 
-[Read the sanitized case study →](https://github.com/gfscipione/business-systems-case-studies/tree/main/insights-measurement-system)
+[Explore the public code](https://github.com/gfscipione/siamo-headless) · [Browse all case studies](https://github.com/gfscipione/business-systems-case-studies)
 
-## How I work
+## Tools I work with
 
-**Observe → clarify → extract rules → define the human/automation boundary → build → test → deploy → monitor → iterate**
+Codex, Figma, Python, FastAPI, Flask, JavaScript, TypeScript, Next.js, React, SQL, SQLite, PostgreSQL, Supabase, REST APIs, webhooks, Linux and Vercel.
 
-I use AI development agents to accelerate research, implementation, debugging, testing, and documentation. I remain responsible for requirements, constraints, expected behavior, validation, and production outcomes.
-
-## Technology
-
-Python, FastAPI, Flask, JavaScript, TypeScript, Next.js, React, SQL, SQLite, PostgreSQL, Supabase, REST APIs, webhooks, browser automation, Linux, Vercel, testing, monitoring, and third-party integrations.
-
-## Contact
-
-- [LinkedIn](https://www.linkedin.com/in/gabrielscipione)
-- [Elevator Lab](https://donebyelevator.com)
-- [gabriel@donebyelevator.com](mailto:gabriel@donebyelevator.com)
+[LinkedIn](https://www.linkedin.com/in/gabrielscipione) · [Elevator Lab](https://donebyelevator.com) · [gabriel@donebyelevator.com](mailto:gabriel@donebyelevator.com)
